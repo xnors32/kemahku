@@ -1,0 +1,4 @@
+{"name":"kemahku","private":true,"type":"module",
+"scripts":{"dev":"vite","build":"vite build","tauri":"tauri"},
+"dependencies":{"@tauri-apps/api":"^2"},
+"devDependencies":{"@tauri-apps/cli":"^2","svelte":"^5","@sveltejs/vite-plugin-svelte":"^5","vite":"^6","tailwindcss":"^4","@tailwindcss/vite":"^4"}}
